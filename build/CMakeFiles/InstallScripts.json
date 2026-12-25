@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/teramoto/maps/sparc/fw_binder/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
