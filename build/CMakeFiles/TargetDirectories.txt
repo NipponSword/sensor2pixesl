@@ -1,3 +1,0 @@
-/home/teramoto/maps/sparc/fw_binder/build/CMakeFiles/pyapx.dir
-/home/teramoto/maps/sparc/fw_binder/build/CMakeFiles/edit_cache.dir
-/home/teramoto/maps/sparc/fw_binder/build/CMakeFiles/rebuild_cache.dir

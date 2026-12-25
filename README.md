@@ -24,3 +24,16 @@ events = pyapx.read_apx("exchange.apx")
 # Print the first event's records
 print(events[0]["records"])
 ```
+## Make pixesl stimuli from Allpix2 and SPICE
+
+```bash
+python3 apx_spice2pixesl.py \
+    --apx   <allpix output>/PixESLWriter/sparc/sparc_beam.apx \
+    --spice <sparc-spice output>/netlist_reader/<name>/simulation_results.csv \
+    --out-dir data/<name>/
+```
+
+The log shows how many hits were joined. Hits that SPICE produced but that have no
+Allpix2 partner are reported, together with how many would match if the SPICE pixel
+ID were decoded row-major instead. If that number is smaller, the pixel numbering in
+sparc-spice `utils.id_to_xy` disagrees with Allpix2.

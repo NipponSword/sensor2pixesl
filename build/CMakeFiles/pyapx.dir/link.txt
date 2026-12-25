@@ -1,1 +1,0 @@
-/usr/bin/c++ -fPIC -shared -flto=auto  -o pyapx.cpython-310-x86_64-linux-gnu.so CMakeFiles/pyapx.dir/src/libapx_py.cpp.o  -Wl,-rpath,/home/teramoto/package/libapx/install/lib /home/teramoto/package/libapx/install/lib/libAPX.so
